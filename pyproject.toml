@@ -70,7 +70,7 @@ dev = [
     "sqlalchemy==2.0.58",
     "towncrier==26.9.0",
     "translationstring==1.4",
-    "types-mock==5.2.0.20260518",
+    "types-mock==5.2.0.20261122",
     "types-translationstring==1.4.0.20260408",
     "zope-sqlalchemy==4.1",
 ]
