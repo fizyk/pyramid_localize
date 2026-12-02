@@ -57,7 +57,7 @@ Changelog = "https://github.com/fizyk/pyramid_localize/blob/v2.1.0/CHANGES.rst"
 
 [dependency-groups]
 dev = [
-    "babel==2.18.0",
+    "babel==2.19.0",
     "mock==5.2.0",
     "mypy==2.4.1; implementation_name=='cpython'",
     "pycountry==26.2.16",
