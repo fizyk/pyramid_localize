@@ -39,7 +39,7 @@ dependencies = [
     "pyramid-basemodel",
     "pyramid-mako",
     "sqlalchemy",
-    "translationstring"
+    "translationstring",
 ]
 
 [[project.authors]]
