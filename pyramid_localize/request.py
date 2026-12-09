@@ -39,7 +39,7 @@ class LocalizeRequestMixin:
         .. note:: see :meth:`pyramid.request.Request.route_url`
         """
         route_kw = self.default_locale(**kw)
-        return super().route_url(route_name, *elements, **route_kw)  # type: ignore[misc,no-any-return]  # ty: ignore[unresolved-attribute]
+        return super().route_url(route_name, *elements, **route_kw)  # type: ignore[misc,no-any-return]  # ty: ignore[missing-attribute]
 
 
 def locale_id(request: Request) -> int:
