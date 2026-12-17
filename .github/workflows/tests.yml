@@ -12,7 +12,7 @@ jobs:
       contents: read
     uses: fizyk/actions-reuse/.github/workflows/shared-tests-pytests.yml@e3d6fc46f2626b76e37dca181bc929e2c2c3d7af # v5.12.4
     with:
-      python-versions: '["3.10", "3.11", "3.12", "3.13", "3.14", "3.15"]'
+      python-versions: '["3.11", "3.12", "3.13", "3.14", "3.15"]'
       dependency-manager: 'uv'
     secrets:
       codecov_token: ${{ secrets.CODECOV_TOKEN }}
