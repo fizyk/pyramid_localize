@@ -63,7 +63,7 @@ dev = [
     "pycountry==26.2.16",
     "pyramid==2.1.0",
     "pyramid-basemodel==1.1.0",
-    "pyramid-mako==1.1.0",
+    "pyramid-mako==1.2",
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
     "pytest-pyramid==1.1.1",
