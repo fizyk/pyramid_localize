@@ -72,7 +72,7 @@ dev = [
     "translationstring==1.4",
     "types-mock==5.2.0.20261122",
     "types-translationstring==1.4.0.20260408",
-    "zope-sqlalchemy==4.1",
+    "zope-sqlalchemy==4.2",
 ]
 release = [
     "tbump==6.11.0",
