@@ -93,6 +93,9 @@ select = [
     "D",   # pydocstyle
     "PL",  # pylint
     "FBT", # flake8-boolean-trap
+    "G",   # flake8-logging-format
+    "LOG", # flake8-logging
+    "T20", # flake8-print
 ]
 
 [tool.pyproject-fmt]
